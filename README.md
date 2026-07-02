@@ -1,2 +1,2 @@
 # Dogfood
-This is our dog food
+This is our dogfood.
